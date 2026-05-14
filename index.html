@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>umaima fitness</title>
+    <link rel="stylesheet" href="css/style.css">
+   <style>
+.header{
+    
+}
+    body {
+        color: white;
+        margin: 0;
+        padding: 0;
+        background: url('img/g.jpg') no-repeat center center fixed;
+        background-size: cover; 
+    }
+    .left{
+        display: inline-block;
+        /* border: 2px solid red; */
+        position: absolute;
+        left: 60px;
+        top: 20px;
+
+    }
+    .mid{
+        display: block;
+        width: 43%;
+        margin:  20px auto;
+        /* border: 2px solid green; */
+
+
+    }
+    .right{
+        position: absolute;
+        right: 34px;
+        top: 43px;
+        display: inline-block;
+        /* border: 2px solid yellow; */
+
+       
+    }
+     .navbar{
+            display: inline-block;
+        }
+        .navbar li{
+            
+            display: inline-block;
+            font-size: 25px;
+            
+        }
+        .navbar li a{
+            color: white;
+            text-decoration: none;
+            padding: 15px 15px;
+        }
+        .navbar li a:hover, .navbar li a.active{
+            text-decoration: underline;
+            color:grey;
+        }
+        .left img{
+            width: 100px;
+            /* margin: auto; */
+            
+        }
+        .left div{
+            text-align: center;
+            font-size: 15px;
+            font-weight: bold;
+            line-height: 19px;
+        
+            
+        }
+        .btn{
+            margin: 0px 0px;
+            background-color: black;
+            color: white;
+            padding: 4px 14px;
+            border: 2px solid gray;
+            border-radius: 12px;
+            font-size: 18px;
+            cursor: pointer;
+
+        }
+        .btn:hover{
+            color: gray;
+        }
+        .container{
+            border: 2px solid white;
+            margin: 50px auto;
+            padding: 75px;
+            width: 30%;
+            border-radius:28px;
+
+
+        }
+        .form-group input{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            display: block;
+            width: 400px;
+            padding: 1px;
+            border: 2px solid black;
+            margin: 11px 0px;
+            font-size: 25px;
+            border-radius: 8px;
+        }
+        .container h1{
+            text-align: center;
+
+        }
+        .container button{
+            display: block;
+            /* width: 400px; */
+            margin: 20px auto;
+            border-radius: 8px;
+
+        }
+</style>
+
+</head>
+<body>
+    <header class="header">
+        <!-- left box for logi -->
+        <div class="left">
+         <img src="img/ff.jpg"> 
+        <div>UA fitness</div>
+
+        </div>
+        <!-- mid box for navigation -->
+        <div class="mid">
+             <ul class="navbar">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+        <!-- right box for buttons -->
+        <div class="right">
+            <button class="btn">Call us now</button>
+            <button class="btn">Email us</button>
+
+        </div>
+    </header>
+    <div class="container">
+        <h1>join the best gym of Rustam</h1>
+        <form action="noaction.php">
+            <div class="form-group">
+                <input type="text" name="" placeholder="enter your name">
+            </div>
+             <div class="form-group">
+                <input type="text" name="" placeholder="enter your age">
+            </div>
+
+             <div class="form-group">
+                <input type="text" name="" placeholder="enter your gender">
+            </div>
+
+             <div class="form-group">
+                <input type="text" name="" placeholder="enter your place">
+            </div>
+            <button class="btn">submit</button>
+
+
+        </form>
+    </div>
+   
+</body>
+</html
